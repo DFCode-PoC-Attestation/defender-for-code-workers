@@ -10,6 +10,8 @@ This public repository is the second producer for the multi-repository GitHub co
 
 The workflow builds local Linux amd64 OCI layouts. It does not push images to a registry. It creates and verifies GitHub-hosted provenance for each OCI manifest SHA-256 value and uploads the evidence as one workflow artifact.
 
+The workflow also creates and verifies a GitHub attestation for `mdatp_process_event_test.py`.
+
 Required workflow permissions:
 
 ```yaml
